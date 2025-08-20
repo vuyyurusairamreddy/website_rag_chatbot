@@ -8,6 +8,8 @@ Step-by-step process for the assignment (Streamlit version):
 6. All logic is in this file for clarity.
 """
 import os
+os.environ["STREAMLIT_SERVER_FILEWATCHERTYPE"] = "none"
+
 import streamlit as st
 from dotenv import load_dotenv
 import requests
